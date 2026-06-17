@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-openai
+streamlit
+tavily-python
+yfinance
+python-dotenv
+reportlab
+langchain-groq

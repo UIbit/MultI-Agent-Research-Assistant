@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+.ipynb_checkpoints/
+*.log
+.vscode/
+
+# Build and distribution
+dist/
+build/
+*.egg-info/
+
+# Project specific
+!/.env.example
